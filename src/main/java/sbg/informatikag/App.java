@@ -1,9 +1,6 @@
 package sbg.informatikag;
 
-import sbg.informatikag.bots.AlwaysCooperatesBot;
-import sbg.informatikag.bots.AlwaysDefectsBot;
-import sbg.informatikag.bots.RandomBot;
-import sbg.informatikag.bots.TitForTatBot;
+import sbg.informatikag.bots.*;
 
 /**
  * Hello world!
@@ -15,6 +12,7 @@ public class App {
         gameManager.botRegistration.registerBot(new AlwaysDefectsBot());
         gameManager.botRegistration.registerBot(new RandomBot());
         gameManager.botRegistration.registerBot(new TitForTatBot());
+        gameManager.botRegistration.registerBot(new TitForTatBot2());
 
         boolean showMatches = false;
 
